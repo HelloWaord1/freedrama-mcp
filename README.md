@@ -1,5 +1,7 @@
 # FreeDrama MCP — short drama catalogue for AI agents
 
+[![FreeDrama MCP connector](https://glama.ai/mcp/connectors/now.freedrama/catalogue/badges/score.svg)](https://glama.ai/mcp/connectors/now.freedrama/catalogue)
+
 Remote [Model Context Protocol](https://modelcontextprotocol.io) server that gives AI assistants structured, read-only data about **vertical short dramas** (1–2 minute episodes) from ReelShort, DramaBox, ShortMax, GoodShort, NetShort and 25+ other apps — powered by [FreeDrama](https://freedrama.now), a free short-drama guide.
 
 - **Endpoint:** `https://freedrama.now/api/mcp` (Streamable HTTP)
@@ -59,6 +61,10 @@ claude mcp add --transport http freedrama https://freedrama.now/api/mcp
   }
 }
 ```
+
+## Try it on Glama
+
+The server is listed as a [Glama connector](https://glama.ai/mcp/connectors/now.freedrama/catalogue): browse its tools, check the quality score and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before adding it to your client.
 
 ## Quick test
 
