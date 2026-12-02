@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "now.freedrama/catalogue",
+  "title": "FreeDrama Short Drama Catalogue",
+  "description": "Search vertical short dramas from ReelShort, DramaBox & 25+ apps: plots, characters, episodes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://freedrama.now",
+  "repository": {
+    "url": "https://github.com/HelloWaord1/freedrama-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://freedrama.now/api/mcp"
+    }
+  ]
+}
